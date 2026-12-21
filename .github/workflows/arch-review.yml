@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0  # Full history for analysis
 
-      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97  # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
         with:
           python-version: "3.11"
 
@@ -40,7 +40,7 @@ jobs:
           python scripts/arch_review.py --questions >> report.md
 
       - name: Create issue
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710  # v6
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa  # v6
         with:
           title: "Monthly Architecture Review — ${{ github.run_id }}"
           content-filepath: report.md
